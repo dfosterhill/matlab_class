@@ -8,7 +8,7 @@ A huge amount of programming for graduate school (and other) boils down to (1) o
 
 A second way of obtaining data is to pull or scrape it directly from a website. What I mean by this is pulling simple text data. Many agencies have ways through which you can query data and create a simple webpage that contains that data as ascii text. Then, you can directly save that data. Well, with Matlab, if we can figure out HOW to create an automatic query and then directly save the data, we can use a simple program to skip the web browser entirely and grab the data. This is a huge accomplishment that will save you tons of time. So, visit [this live script](week10_urlwrite.mlx) to see an example based on USGS streamflow data.
 
-## Automating Matlab Runms
+## Automating Matlab Runs
 
 Ok, so I'd like to next talk a little bit about how we can run Matlab jobs in a more efficient and, possibly, fully automatic way. Let's look at some of the discussion in [week10_batch_schedule.mlx](week10_batch_schedule.mlx). 
 
